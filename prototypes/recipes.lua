@@ -1318,7 +1318,7 @@ data:extend{
         },
         results = {},
         energy_required=0.1,
-        subgroup="fluid",
+        subgroup="crylib-fluid-venting",
         hide_from_signal_gui = false
     },
     {
@@ -1333,7 +1333,7 @@ data:extend{
         },
         results = {},
         energy_required=0.1,
-        subgroup="fluid",
+        subgroup="crylib-fluid-venting",
         hide_from_signal_gui = false
     },
 }
