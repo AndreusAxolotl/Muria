@@ -30,6 +30,18 @@ data:extend {
         type = "unlock-recipe",
         recipe = "steam-condensation"
       },
+      {
+        type = "unlock-recipe",
+        recipe = "hydrogen-venting"
+      },
+      {
+        type = "unlock-recipe",
+        recipe = "oxygen-venting"
+      },
+      {
+        type = "unlock-recipe",
+        recipe = "chlorine-venting"
+      },
     },
     prerequisites = { "space-platform-thruster", "military-3"},
     unit =

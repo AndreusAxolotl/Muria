@@ -1,3 +1,15 @@
+local function generate_void_icons(fluid_icons)
+    local icons = fluid_icons
+    if not icons then return end
+
+    icons = table.deepcopy(icons)
+    table.insert(icons, 1, {
+        icon = "__core__/graphics/filter-blacklist.png",
+        icon_size = 101,
+    })
+    return icons
+end
+
 data:extend{
 {
     type = "recipe",
@@ -1293,7 +1305,41 @@ data:extend{
     results = {{type = "item", name = "copper-cable", amount = 2}},
     allow_productivity = true,
     auto_recycle = false,
-  },}
+  },
+  {
+        type = "recipe",
+        name = "oxygen-venting",
+        enabled = false,
+        hidden_in_factoriopedia = true,
+        icons = generate_void_icons({{icon = "__Muria-Graphics__/graphics/icons/oxygen.png", icon_size = 64}}),
+        categories = {"chemistry"},
+        ingredients = {
+            {type = "fluid",name = "oxygen", amount=54},
+        },
+        results = {},
+        energy_required=0.1,
+        subgroup="fluid",
+        hide_from_signal_gui = false
+    },
+    {
+        type = "recipe",
+        name = "chlorine-venting",
+        enabled = false,
+        hidden_in_factoriopedia = true,
+        icons = generate_void_icons({{icon = "__Muria-Graphics__/graphics/icons/chlorine.png", icon_size = 64}}),
+        categories = {"chemistry"},
+        ingredients = {
+            {type = "fluid",name = "chlorine", amount=54},
+        },
+        results = {},
+        energy_required=0.1,
+        subgroup="fluid",
+        hide_from_signal_gui = false
+    },
+}
+
+
+
   if mods["quality"] then
 data:extend{ 
   {
