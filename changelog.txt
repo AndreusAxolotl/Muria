@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.11.9
+Date: 2026-12-10
+  attention on aisle 3, extra carbon found!:
+
+  Changes:
+    - Matched the numbers for oxyhydrogen combustion to the 2.1 acid neutralisation (every ingredient was divided by 10). Carbon demand has been reduced to 1 from 2 and time has been fully rebalanced to 0.5. Steam production is now a bit more complicated and carbon expensive, which was the goal with the update since i noticed that carbon usage from eschatotaxites/spoilage was really low. Factories will require extra chem plants/speed now so be warned.
+---------------------------------------------------------------------------------------------------
 Version: 1.11.8
 Date: 2026-12-05
   venting away a mistake:
