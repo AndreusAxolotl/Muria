@@ -355,8 +355,41 @@ data:extend{
     },
     allow_productivity = true,
     categories = {"organic", "biovat-processes"},
-    auto_recycle = false,
-    
+    auto_recycle = false,    
+},
+{
+    type = "recipe",
+    name = "eschatotaxite-paste-drying",
+    icon = "__Muria-Graphics__/graphics/icons/eschatotaxite-paste-drying.png",
+    enabled = false,
+    energy_required = 5,
+    ingredients = {
+        {type = "item", name = "eschatotaxite-paste",   amount = 5},},
+    results = {
+        {type = "item", name = "dried-eschatotaxite-paste", amount = 5, ignored_by_productivity = 5},
+        {type = "fluid", name = "water",   amount = 3, ignored_by_stats = 3, ignored_by_productivity = 3},
+    },
+    allow_productivity = false,
+    allow_quality = false,
+    categories = {"chemistry"},
+    auto_recycle = false,    
+},
+{
+    type = "recipe",
+    name = "rehydrating-eschatotaxite-paste",
+    icon = "__Muria-Graphics__/graphics/icons/rehydrating-eschatotaxite-paste.png",
+    enabled = false,
+    energy_required = 5,
+    ingredients = {
+        {type = "item", name = "dried-eschatotaxite-paste",   amount = 5},
+        {type = "fluid", name = "water",   amount = 20},},
+    results = {
+        {type = "item", name = "eschatotaxite-paste", amount = 5, ignored_by_stats = 5, ignored_by_productivity = 5},
+    },
+    allow_productivity = false,
+    allow_quality = false,
+    categories = {"chemistry"},
+    auto_recycle = false,    
 },
 {
     type = "recipe",
@@ -796,12 +829,14 @@ data:extend{
     ingredients =
     {
       {type = "item", name = "eschatotaxite-paste", amount = 10},
+      {type = "item", name = "yumako-mash", amount = 10},
       {type = "fluid", name = "hydrogen", amount = 10},
-      {type = "item", name = "carbon", amount = 2}
+      {type = "item", name = "carbon", amount = 3}
     },
-    results = {{type="item", name="carbon-fiber", amount=1}},
+    results = {{type="item", name="carbon-fiber", amount=5}},
     allow_productivity = true,
     auto_recycle = false,
+    surface_conditions = {{property = "pressure", min = 2000, max = 2000}},
     crafting_machine_tint =
     {
       primary = {r = 9, g = 0, b = 220, a = 1.000},

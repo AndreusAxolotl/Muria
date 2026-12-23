@@ -364,6 +364,39 @@ data:extend {
   },
   {
     type = "technology",
+    name = "eschatotaxite-paste-drying",
+    icon = "__Muria-Graphics__/graphics/technology/eschatotaxite-paste-drying.png",
+    icon_size = 256,
+    effects =
+    {
+      {
+        type = "unlock-recipe",
+        recipe = "eschatotaxite-paste-drying"
+      },
+      {
+        type = "unlock-recipe",
+        recipe = "rehydrating-eschatotaxite-paste"
+      },
+    },
+    prerequisites = { "acidworking-science-pack"},
+    unit =
+    {
+      count = 500,
+      ingredients =
+      {
+        { "automation-science-pack",      1 },
+        { "logistic-science-pack",        1 },
+        { "chemical-science-pack",        1 },
+        { "production-science-pack",      1 },
+        { "utility-science-pack",         1 },
+        { "space-science-pack",           1 },
+        { "acidworking-science-pack",     1 },
+      },
+      time = 60
+    }
+  },
+  {
+    type = "technology",
     name = "advanced-paste-applications",
     icon = "__Muria-Graphics__/graphics/technology/advanced-paste-applications.png",
     icon_size = 256,
@@ -378,7 +411,7 @@ data:extend {
         recipe = "eschatotaxite-carbon-fiber"
       },
     },
-    prerequisites = { "acidworking-science-pack", "carbon-fiber"},
+    prerequisites = { "offworld-chlorine-compounds-production", "carbon-fiber", "eschatotaxite-paste-drying"},
     unit =
     {
       count = 750,

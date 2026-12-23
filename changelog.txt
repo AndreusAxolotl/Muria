@@ -1,4 +1,16 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.12.0
+Date: 2026-12-23
+  christmas is soon!:
+
+  Changes:
+    - Modified the carbon fiber from eschatotaxite paste recipe to now be an upgraded version of the standard fiber recipe. The recipe is now exclusive to Gleba and will require the player to export eschatotaxite paste to have a better yield of fiber on Gleba. This was done to not rid Gleba of one of its main exports.
+    - To aid in the exporting of paste, you can now dry up paste to transport it easily in space. It'll still spoil but take a lot longer. Once you get it to the needed location, you can rehydrate it.
+    - Updated the molten lead icon. (Thanks Talandar!)
+
+  Notes:
+    - Factories that made use of the old carbon fiber recipe on Muria will have to be rebuilt.
+---------------------------------------------------------------------------------------------------
 Version: 1.11.9
 Date: 2026-12-10
   attention on aisle 3, extra carbon found!:

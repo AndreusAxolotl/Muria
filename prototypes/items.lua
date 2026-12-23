@@ -136,6 +136,7 @@ data:extend{
     base_color = {0.36, 0.14, 0.12},
     flow_color = {0.36, 0.14, 0.12},
     icon = "__Muria-Graphics__/graphics/icons/molten-lead.png",
+    order = "b[new-fluid]-b[vulcanus]-c[molten-lead]",
     auto_barrel = false
   },
   {
@@ -574,6 +575,23 @@ data:extend{
         }
       }
     },
+  },
+  {
+    type = "item",
+    name = "dried-eschatotaxite-paste",
+    icon = "__Muria-Graphics__/graphics/icons/dried-eschatotaxite-paste.png",
+    subgroup = "muria-agriculture",
+    order = "b-b",
+    default_import_location = "muria",
+    inventory_move_sound = space_age_item_sounds.agriculture_inventory_move,
+    pick_sound = space_age_item_sounds.agriculture_inventory_pickup,
+    drop_sound = space_age_item_sounds.agriculture_inventory_move,
+    stack_size = 100,
+    weight = 3.33 * kg,
+    fuel_categories = {"chemical"},
+    spoil_ticks = 90 * minute,
+    spoil_result = "carbon",
+    fuel_value = "500kJ",
   },
   {
     type = "ammo",
